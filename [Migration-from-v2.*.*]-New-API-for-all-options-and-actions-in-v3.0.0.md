@@ -53,7 +53,7 @@ Each key in the object has a comment containing the old option name and path.
 
   enableDates: [], // settings.range.enabled
   enableEdgeDatesOnly: true, // settings.range.edgesOnly
-  enableDateToggle: true, // toggleSelected
+  enableDateToggle: true, // toggleSelected or cancelableDay
   enableWeekNumbers: false, // settings.visibility.weekNumbers
   enableMonthChangeOnDayClick: true, // switchMonthForDate
   enableJumpToSelectedDate: false, // jumpToSelectedDate
