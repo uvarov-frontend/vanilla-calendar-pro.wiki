@@ -48,7 +48,7 @@ Each key in the object has a comment containing the old option name and path.
   disableAllDates: false, // settings.range.disableAllDays
   disableDatesPast: false, // settings.range.disablePast
   disableDatesGaps: false, // settings.range.disableGaps
-  disableWeekdays: [], // settings.visibility.weekend
+  disableWeekdays: [], // settings.range.disableWeekday
   disableToday: false, // settings.visibility.today
 
   enableDates: [], // settings.range.enabled
